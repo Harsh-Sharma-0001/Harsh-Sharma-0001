@@ -1,93 +1,26 @@
-<div align="center">
+# 💫 About Me:
+Hey, I'm Harsh Sharma — a Computer Science undergrad at GLA University and a backend-focused full-stack developer who loves building things that work in real time.<br>I specialize in the MERN stack (MongoDB, Express.js, React.js, Node.js), with a strong foundation in RESTful API design, Socket.IO, WebRTC, and JWT-based authentication. Whether it's architecting a scalable backend from scratch or wiring up a low-latency video communication layer, I enjoy owning the full journey — from system design to deployment.<br>Some things I've built that I'm proud of: A real-time video interview platform powered by WebRTC and an AI feedback engine (TensorFlow.js) that cut evaluation time by 30%, and a live AI fact-checking agent that processes speech-to-text and validates claims in real time using LLM APIs and multi-source verification — both with full CI/CD pipelines and automated testing via Jest and GitHub Actions.<br>I'm also a competitive problem-solver — ranked in the top 1.5% nationally at the Adobe India Hackathon 2025 out of over 262,000 participants, and a Top 5 Finalist at HackCentrix 2026.<br>I'm passionate about writing clean, maintainable code and building backend systems that can actually scale. Always open to collaborating on interesting projects, contributing to open source, or just talking tech.<br><br>📍 Khurja, UP, India <br>📬 panditharshsharma34@gmail.com
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Harsh%20Sharma&fontSize=48&fontAlignY=35" width="100%" alt="Harsh Sharma"/>
 
-</div>
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/harsh-sharma-a176ba31a) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:panditharshsharma34@gmail.com) 
 
-```js
-const developer = {
-  name: 'Harsh Sharma',
-  username: 'Harsh-Sharma-0001',
-  bio: 'Backend-focused full-stack developer',
-  location: 'Khurja, Uttar Pradesh',
-};
-```
+# 💻 Tech Stack:
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=for-the-badge&logo=babel&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
 
----
+## 📊 GitHub Stats:
+![Harsh's GitHub stats](https://github-readme-stats-tan-theta-79.vercel.app/api?username=Harsh-Sharma-0001&show_icons=true&theme=tokyonight)
 
-<div align="center">
+## 🔥 GitHub Streak:
+[![GitHub Streak](https://harsh-sharma-github-streak.vercel.app?user=Harsh-Sharma-0001&theme=tokyonight)](https://git.io/streak-stats)
 
-## 🧠 About Me
+## 💻 Most Used Languages:
+![Top Langs](https://github-readme-stats-tan-theta-79.vercel.app/api/top-langs/?username=Harsh-Sharma-0001&layout=compact&theme=tokyonight)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=700&color=1AD585&center=true&vCenter=true&multiline=true&repeat=false&width=650&height=170&lines=Hey+%F0%9F%91%8B+I'm+Harsh+Sharma;B.Tech+CSE+%40+GLA+University;MERN+%7C+Socket.IO+%7C+WebRTC+%7C+JWT;Building+real-time+and+AI-powered+apps;Always+open+to+collaborate" alt="About me"/>
-
-🏆 Top 1.5% nationally, Adobe India Hackathon 2025 (262,000+ participants)<br/>
-🥇 Top 5 Finalist, HackCentrix 2026
+## 🐍 Contribution Animation:
+![Snake animation](https://raw.githubusercontent.com/Harsh-Sharma-0001/Harsh-Sharma-0001/output/github-contribution-grid-snake.svg)
 
 ---
+[![](https://visitcount.itsvg.in/api?id=Harsh-Sharma-0001&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 📊 GitHub Overview
-
-<img src="https://harsh-sharma-github-streak.vercel.app?user=Harsh-Sharma-0001&theme=tokyonight" alt="Streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh-Sharma-0001&theme=tokyo-night&area=true" width="100%" alt="Contribution graph"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Harsh-Sharma-0001&theme=tokyonight&utcOffset=5.5" alt="Commit hours"/>
-
-<img src="https://github-readme-stats-tan-theta-79.vercel.app/api?username=Harsh-Sharma-0001&show_icons=true&theme=tokyonight" height="165" alt="Stats"/>
-<img src="https://github-readme-stats-tan-theta-79.vercel.app/api/top-langs/?username=Harsh-Sharma-0001&layout=compact&theme=tokyonight" height="165" alt="Top languages"/>
-
----
-
-## 🧰 Tech Stack
-
-| 🌐 Frontend |
-|:---:|
-| <img src="https://skillicons.dev/icons?i=js,react,redux,html,css,tailwind" alt="Frontend"/> |
-| **⚙️ Backend** |
-| <img src="https://skillicons.dev/icons?i=nodejs,express,java,py,postman,jest" alt="Backend"/> |
-| **🗄️ Databases** |
-| <img src="https://skillicons.dev/icons?i=mongodb,mysql,redis,supabase,firebase" alt="Databases"/> |
-| **🧠 AI & Data** |
-| <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,r" alt="AI and data"/> |
-| **🛠️ Cloud & Tools** |
-| <img src="https://skillicons.dev/icons?i=aws,cloudflare,vercel,netlify,git,github,githubactions" alt="Tools"/> |
-
----
-
-## 🚀 Featured Projects
-
-| Project | What it is |
-|---|---|
-| [**Yugam**](https://github.com/Harsh-Sharma-0001/Yugam) | Multi-agent AI-powered interview platform |
-| [**InTouch**](https://github.com/Harsh-Sharma-0001/InTouch) | WebRTC video interview platform |
-| [**LiveTruth**](https://github.com/Harsh-Sharma-0001/LiveTruth) | Real-time AI fact-checking agent |
-| [**SwiftChat**](https://github.com/Harsh-Sharma-0001/SwiftChat) | Full-stack AI-augmented chat app |
-
----
-
-## 🎮 My Dev Playground
-
-<img src="https://leetcard.jacoblin.cool/Harsh_Sharma_123?theme=dark&ext=contest" alt="LeetCode stats"/>
-
-## 💡 Quote of the Day
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote"/>
-
----
-
-## 🔗 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-sharma-a176ba31a/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Harsh_Sharma_123/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:panditharshsharma34@gmail.com)
-
-## 🐍 Contribution Animation
-
-<img src="https://raw.githubusercontent.com/Harsh-Sharma-0001/Harsh-Sharma-0001/output/github-contribution-grid-snake.svg" width="100%" alt="Snake"/>
-
-<img src="https://komarev.com/ghpvc/?username=Harsh-Sharma-0001&label=VISITORS&style=for-the-badge&color=0e75b6" alt="Visitors"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt=""/>
-
-</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
